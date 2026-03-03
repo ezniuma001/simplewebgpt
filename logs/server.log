@@ -1,0 +1,19 @@
+/Users/niuma001/.openclaw/workspace/simpleWebGPT/app.py:226: SyntaxWarning: "\*" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\*"? A raw string is also an option.
+  .replace(/\*\*(.*?\*)\*/g, '<strong>$1</strong>')
+INFO:     Started server process [11991]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8080 (Press CTRL+C to quit)
+INFO:     127.0.0.1:52508 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:52510 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52515 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52517 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52554 - "GET /?nocache= HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52559 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52610 - "GET /?nocache= HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52610 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52633 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52652 - "OPTIONS /generate-stream HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:52654 - "OPTIONS /generate HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:52657 - "OPTIONS /generate-stream HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:52657 - "OPTIONS /generate HTTP/1.1" 405 Method Not Allowed
